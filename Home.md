@@ -11,7 +11,7 @@ You can add Parworks to an existing Steamworks Ext. project with no issues and i
 - All methods are bound as-is in the Steamworks headers
 - If an array of handles is written to by Steamworks, the Parworks method takes a GML array as input
 - If a method returns a struct, Parworks returns a GML struct with fields exactly the same as in the headers
-
+- If a method writes into some non-array argument by reference, the GML function takes a struct, and sets the .refval member to that value.
 
 ## Please see the Steamworks SDK documentation for more information about implemented methods:
 
@@ -26,13 +26,13 @@ What's implemented:
 
 - ISteamUtils
 
-  `IsSteamRunningOnSteamDeck`, `ShowFloatingGamepadTextInput`, `SetGameLauncherMode`, `DismissFloatingGamepadTextInput`
+  `IsSteamRunningOnSteamDeck`, `ShowFloatingGamepadTextInput`, `SetGameLauncherMode`, `DismissFloatingGamepadTextInput`, `GetIPv6ConnectivityState`, `FilterText`, `InitFilterText`, `IsSteamChinaLauncher`, `SetVRHeadsetStreamingEnabled`, `IsVRHeadsetStreamingEnabled`, `StartVRDashboard`, `IsSteamInBigPictureMode`, `SetOverlayNotificationInset`, `IsSteamRunningInVR`, `GetSteamUILanguage`, `GetEnteredGamepadTextInput`, `GetEnteredGamepadTextLength`, `ShowGamepadTextInput`.
 
-  +callbacks dispatched by `ShowFloatingGamepadTextInput`
+  +callbacks dispatched by `ShowFloatingGamepadTextInput` and `ShowGamepadTextInput`.
 
 - ISteamRemoteStorage
 
-  `BeginFileWriteBatch`, `EndFileWriteBatch` (for Steam Deck suspension stuff)
+  `BeginFileWriteBatch`, `EndFileWriteBatch`, `GetLocalFileChangeCount`, `GetLocalFileChange` and the `OnRemoteStorageLocalFileChange` callback. (For Steam Cloud Dynamic)
 
 
 
