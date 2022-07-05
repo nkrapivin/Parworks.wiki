@@ -1,6 +1,6 @@
 # Welcome to the Parworks wiki!
 
-Parworks is designed to fix mistakes in YoYoGames's Steamworks Extension that they don't want to fix either due to laziness, or due to lack of competence.
+Parworks is designed to add new functionality to the YoYoGames's Steamworks Extension, nothing more.
 
 It is designed to interop with the existing YoYoGames's extension, and build on top of it.
 
